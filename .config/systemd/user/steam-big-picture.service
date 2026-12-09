@@ -1,0 +1,8 @@
+[Unit]
+Description=Steam Big Picture
+After=graphical-session.target
+
+[Service]
+Type=exec
+ExecStart=/usr/bin/steam -gamepadui
+Restart=no

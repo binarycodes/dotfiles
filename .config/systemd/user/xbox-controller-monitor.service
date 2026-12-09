@@ -1,0 +1,15 @@
+[Unit]
+Description=Launch Steam when Xbox controller connects
+Wants=bluetooth.target
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+Type=simple
+Environment=XBOX_CONTROLLER_MAC=3C:FA:06:62:22:FF
+ExecStart=%h/.local/libexec/xbox-steam-monitor
+Restart=on-failure
+RestartSec=3
+
+[Install]
+WantedBy=graphical-session.target
