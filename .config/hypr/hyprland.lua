@@ -152,6 +152,10 @@ hl.bind(mainMod .. " + " .. "R", hl.dsp.exec_cmd("rofi -show combi -modes combi 
 hl.bind(mainMod .. " + " .. "W", hl.dsp.exec_cmd("rofi -no-config -theme fullscreen-preview.rasi -show filebrowser -filebrowser-command 'awww img ' -filebrowser-directory ~/pictures/wallpaper -filebrowser-sorting-method mtime -selected-row 1 >/dev/null"))
 hl.bind(mainMod .. " + " .. "S", hl.dsp.exec_cmd("bash -c 'grim -g \"$(slurp)\" - | wl-copy'"))
 
+hl.bind(mainMod .. " + " .. "A", hl.dsp.exec_cmd("voxtype record start"))
+hl.bind(mainMod .. " + " .. "A", hl.dsp.exec_cmd("voxtype record stop"), { release = true })
+
+
 -- window manager
 hl.bind(mainMod .. " + " .. "Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + " .. "M", hl.dsp.exit())
