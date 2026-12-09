@@ -79,6 +79,7 @@ fi
 
 
 export AGENT_CONFIG_REPO=https://github.com/binarycodes/agent-config.git
+export LLAMA_SWAP_URL=http://host.containers.internal:8080
 
 for file in ~/.config/zsh/functions/*.sh(N); do
     source "${file}"
