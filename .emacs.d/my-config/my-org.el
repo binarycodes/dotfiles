@@ -1,3 +1,4 @@
+;;; my-org.el -*- lexical-binding: t; -*-
 (provide 'my-org)
 
 

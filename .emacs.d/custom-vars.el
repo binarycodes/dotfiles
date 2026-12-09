@@ -1,3 +1,5 @@
+;;; my-org.el -*- lexical-binding: t; -*-
+
 (custom-set-variables
  ;; custom-set-variables was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
@@ -7,9 +9,10 @@
  '(package-selected-packages
    '(ansible-vault company dockerfile-mode doom-modeline drag-stuff
                    elisp-autofmt embark-consult go-mode hyperbole
-                   lsp-mode magit marginalia nimbus-theme orderless
-                   poly-ansible sops terraform-mode tree-sitter
-                   treemacs vertico vterm wgrep)))
+                   just-mode just-ts-mode lsp-mode magit marginalia
+                   nftables-mode nimbus-theme orderless poly-ansible
+                   sops terraform-mode tree-sitter treemacs vertico
+                   vterm wgrep)))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
