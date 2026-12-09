@@ -1,0 +1,8 @@
+# systemd user unit enablement symlinks
+#
+# These are created by `systemctl --user enable <unit>` and point at
+# absolute paths, so they only resolve on the machine that created them.
+# They are local state, not dotfile content: re-create them after checkout
+# (e.g. `systemctl --user enable emacs.service voxtype.service
+# xbox-controller-monitor.service`) rather than tracking them.
+.config/systemd/user/*.wants/
